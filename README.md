@@ -7,7 +7,7 @@
 
 
 
-- 🌱 I’m currently learning **PYTHON FASTAPI **
+- 🌱 I’m currently learning **PYTHON FASTAPI  PLAYWRIGHT **
 
 - 👨‍💻 All of my projects are available at [https://github.com/RATHODASHUTOSHSINGHGOVINDSINGH](https://github.com/RATHODASHUTOSHSINGHGOVINDSINGH)
 
@@ -24,11 +24,6 @@
 
  
 
-  [![Ashutosh's GitHub stats](https://github-readme-stats.vercel.app/api/top-langs?username=rathodashutoshsinghgovindsingh)](https://github.com/rathodashutoshsinghgovindsingh/github-readme-stats)
-
- 
-
- [![Ashutosh's GitHub stats](https://github-readme-stats.vercel.app/api?username=rathodashutoshsinghgovindsingh)](https://github.com/rathodashutoshsinghgovindsingh/github-readme-stats)
-
+  
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rathodashutoshsinghgovindsingh&" alt="rathodashutoshsinghgovindsingh" /></p>
